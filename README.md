@@ -1,5 +1,7 @@
 # Here Comes the Horde - Мод-меню и таблица .CT
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/here-comes-the-horde/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)**
+
 Стена на 500 000 HP, быстрый призыв отрядов, бесплатная стройка, множители золота и душ, таланты за 1 душу и таблица Cheat Engine `v1.1` (версия `1.2.0`, сборка `26864614`, подходит и для Demo; Windows и Steam Deck).
 
 ## Скачать
