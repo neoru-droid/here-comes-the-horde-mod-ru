@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/here-comes-the-horde/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
+
+# Here Comes the Horde - Mod Menu & Cheat Engine Table (.CT)
+
+In-game F1 mod menu and .CT table v1.1: 500,000 HP wall, fast unit summoning, free building, gold and soul multipliers, and 1-soul talents.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Invincible 500,000 HP wall, fast unit summoning, and free building
+- Gold and soul multipliers plus all talents reduced to 1 soul
+- Compatible with game version 1.2.0 and the demo, plus Cheat Engine .CT table v1.1
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [0/65](https://www.virustotal.com/gui/file/3239b8905a0cfab17a7d50639dc512e444af7f660728f004cdf5913820827b48) (`HereComesTheHorde-Trainer-RU-v1.1.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/here-comes-the-horde/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Here Comes the Horde - Мод-меню и таблица .CT
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/here-comes-the-horde/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)**
