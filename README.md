@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows run `HereComesTheHorde-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [0/65](https://www.virustotal.com/gui/file/3239b8905a0cfab17a7d50639dc512e444af7f660728f004cdf5913820827b48) (`HereComesTheHorde-Trainer-RU-v1.1.zip`)
+VirusTotal: [0/65](https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a2e84bd3a54ecb365dd41825ea2e8769156cd0fc) (`HereComesTheHorde-Trainer-RU-v1.2.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/here-comes-the-horde/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -39,14 +39,14 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/3239b8905a0cfab17a7d50639
 Стена на 500 000 HP, быстрый призыв отрядов, бесплатная стройка, множители золота и душ, таланты за 1 душу и таблица Cheat Engine `v1.1` (версия `1.2.0`, сборка `26864614`, подходит и для Demo; Windows и Steam Deck).
 
 ## Скачать
-- **[Скачать мод-меню v1.1 (ZIP)](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/download/v1.1.0/HereComesTheHorde-Trainer-RU-v1.1.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/tag/v1.1.0) · [Как установить](#установка)
+- **[Скачать мод-меню v1.1 (ZIP)](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/download/v1.2.0/HereComesTheHorde-Trainer-RU-v1.2.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/tag/v1.1.0) · [Как установить](#установка)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)**
 - **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше (`120 ₽/мес на все релизы или разовый пост 150 ₽`), своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
 
 ![Here Comes the Horde - Мод-меню](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `HereComesTheHorde-Trainer-Setup.exe` -> **«Установить мод-меню»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
+1. **Windows:** закройте игру, распакуйте архив и запустите `HereComesTheHorde-Trainer.bat (0 .exe)` -> **«Установить мод-меню»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
 2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh` рядом с `.exe`.
 3. В релизной сборке игра читает `.ini` при запуске: после переключения опций в оверлее (`F1` / `L3 + R3`) перезапустите игру.
 4. **Удаление:** кнопка **«Удалить и вернуть оригинал»** в том же установщике.
