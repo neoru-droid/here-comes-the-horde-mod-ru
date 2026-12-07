@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/here-comes-the-horde/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/here-comes-the-horde/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
 
 # Here Comes the Horde - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Here Comes the Horde - Мод-меню и таблица .CT
 
@@ -41,7 +41,7 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a
 ## Скачать
 - **[Скачать мод-меню v1.1 (ZIP)](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/download/v1.2.0/HereComesTheHorde-Trainer-RU-v1.2.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/tag/v1.1.0) · [Как установить](#установка)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)**
-- **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше (`120 ₽/мес на все релизы или разовый пост 150 ₽`), своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 
 ![Here Comes the Horde - Мод-меню](docs/screenshots/cover_wide.png)
 
