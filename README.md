@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/here-comes-the-horde/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/here-comes-the-horde/)
 
 # Here Comes the Horde - Mod Menu & Cheat Engine Table (.CT)
 
 In-game F1 mod menu and .CT table v1.1: 500,000 HP wall, fast unit summoning, free building, gold and soul multipliers, and 1-soul talents.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/here-comes-the-horde/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/here-comes-the-horde/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
 
@@ -26,9 +26,9 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/here-comes-the-horde/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/here-comes-the-horde/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a
 
 Стена на 500 000 HP, быстрый призыв отрядов, бесплатная стройка, множители золота и душ, таланты за 1 душу и таблица Cheat Engine `v1.1` (версия `1.2.0`, сборка `26864614`, подходит и для Demo; Windows и Steam Deck).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/here-comes-the-horde/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/here-comes-the-horde/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/here-comes-the-horde/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/here-comes-the-horde/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/b3cdcac4-e365-460f-9d19-4536f8c2df0c) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -79,4 +79,4 @@ VirusTotal: [0/65](https://www.virustotal.com/gui/file/bcf8f7c06cf2db9e48fb9869a
 
 Нашли баг после патча - пишите в [Issues](https://github.com/neoru-droid/here-comes-the-horde-mod-ru/issues).
 
-[Сайт каталога](https://neoru-droid.github.io/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
+[Сайт каталога](https://neoru-droid.com/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
